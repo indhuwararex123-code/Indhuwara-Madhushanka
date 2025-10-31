@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Boost AI",
+  "description": "An AI-powered application to help users practice for the IELTS exam. It includes modules for speaking, listening, vocabulary, and performance tracking, utilizing Gemini for real-time feedback and content generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
